@@ -15,7 +15,7 @@ def get_ai_assessment(prompt, pdf_url=None):
         prompt, pdf_url)
     try:
         response = client.responses.create(
-            model="gpt-5",
+            model="gpt-6.2-sol",
             input=prompt_with_maybe_pdf_attached,
             timeout=60
         )
